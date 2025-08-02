@@ -1,0 +1,334 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --dark-bg: linear-gradient(180deg, #040918 0%, #091540 100%) no-repeat;
+    --default-font: "Poppins", sans-serif;
+
+    --neutral-900: hsl(227, 75%, 14%);
+    --neutral-800: hsl(226, 25%, 17%);
+    --neutral-700: hsl(225, 23%, 24%);
+    --neutral-600: hsl(226, 11%, 37%);
+    --neutral-300: hsl(0, 0%, 78%);
+    --neutral-200: hsl(217, 61%, 90%);
+    --neutral-100: hsl(0, 0%, 93%);
+    --neutral-0: hsl(200, 60%, 99%);
+
+    /* RED */
+    --red-400: hsl(3, 86%, 64%);
+    --red-500: hsl(3, 71%, 56%);
+    --red-700: hsl(3, 77%, 44%);
+    
+    /*Light Colors*/
+    --light-bg: linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%) no-repeat;
+    /* END*/
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: var(--dark-bg);
+    font-size: 16px;
+    font-family: var(--default-font);
+}
+
+main{
+    width: 70%;
+    min-height: 100vh;
+    margin: 2rem auto;
+}
+
+/* DARK MODE */
+.header__top{
+    width: 100%;
+    background-color: var(--neutral-800);
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.logo__img{
+    cursor: pointer;
+}
+
+.btn-sun{
+    background-color: var(--neutral-700);
+    padding: 10px 18px;
+    font-size: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: background-color 500ms ease-in;
+}
+
+.btn-sun:hover{
+    background-color: var(--neutral-600);
+}
+
+/* Extensions Header */
+.extensions header{
+    display: flex;
+    justify-content: space-between;
+    margin: 3rem auto;
+}
+
+.title__extension{
+    color: var(--neutral-0);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.btn__tag{
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    border: 1px solid var(--neutral-600);
+    margin: 0 5px;
+    color: var(--neutral-100);
+    background-color: hsl(225, 23%, 24%);
+    cursor: pointer;
+    transition: background-color 500ms ease-in;
+}
+
+.btn__tag:hover{
+    background-color: var(--neutral-600);
+}
+
+.btn__actual{
+    background-color: var(--red-400);
+    color: var(--neutral-900);
+    border: none;
+    transition: background-color 500ms ease-in;
+}
+
+.btn__actual:hover{
+    background-color: var(--red-500);
+}
+
+/* GRID Extensions */
+.extensions__section{
+    max-width: 100%;
+    display: grid;
+    gap: 1em;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+}
+
+/* Extensions Styles*/
+.extension{
+    max-width: 450px;
+    margin: 0 auto;
+    height: auto;
+    padding: 15px;
+    background-color: var(--neutral-800);
+    border-radius: 15px;
+    border: 1px solid var(--neutral-600);
+}
+
+/* Header Extensions Styles*/
+.header__extension{
+    display: flex;
+    gap: 1em;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+
+.title__extensions{
+    color: var(--neutral-0);
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+.text__extension p{
+    font-weight: 300;
+    color: var(--neutral-200);
+    max-width: 90%;
+}
+
+.header__extension img{
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+/*                         */
+
+/* Bottom Styles Extension */
+
+.extension__bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.btn__remove{
+    background-color: var(--neutral-800);
+    padding: 10px 15px;
+    border: 1px solid var(--neutral-600);
+    font-size: 1rem;
+    border-radius: 20px;
+    color: var(--neutral-300);
+    font-weight: 500;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 500ms ease-in, color 500ms ease-in, border 500ms ease-in;
+}
+
+.btn__remove:hover{
+    background-color: var(--red-500);
+    color: var(--neutral-800);
+    border: 1px solid var(--red-500);
+}
+
+button:focus{
+    outline: 2px double var(--red-400);
+}
+
+/* Toggle Button Styles */
+
+/* Hide the default checkbox */
+.toggle-switch input {
+  display: none;
+}
+
+/* Style the overall switch container */
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 45px; /* Adjust as needed */
+  height: 24px; /* Adjust as needed */
+}
+
+/* Style the slider background */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: var(--neutral-600); /* Default off state color */
+  border-radius: 34px; /* Makes it rounded */
+  transition: .4s; /* Smooth transition for changes */
+}
+
+/* Style the slider knob using ::before or ::after */
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 1.2rem; /* Adjust as needed */
+  width: 1.2rem; /* Adjust as needed */
+  left: 4px;
+  bottom: 3px;
+  background-color: #FFF; /* Knob color */
+  border-radius: 50%; /* Makes it circular */
+  transition: .4s;
+}
+
+/* Change background color when checked */
+.toggle-switch input:checked + .slider {
+  background-color: var(--red-400); /* On state color */
+}
+
+/* Move the knob when checked */
+.toggle-switch input:checked + .slider:before {
+  transform: translateX(18px); /* Adjust to match knob size and container width */
+}
+
+/**/
+
+/*                   */
+
+/* END DARK MODE */
+/* LIGHT MODE */
+body.light__mode{
+    background: var(--light-bg);
+}
+
+body.light__mode .header__top{
+    background-color: var(--neutral-0);
+    box-shadow: 2px 2px 5px 0px var(--neutral-900);
+}
+
+body.light__mode .btn-sun{
+    background-color: var(--neutral-100);
+}
+
+body.light__mode .btn-sun:hover{
+    background-color: var(--neutral-300);
+}
+
+body.light__mode .title__extension{
+    color: var(--neutral-800);
+}
+
+body.light__mode .btn__tag{
+    background-color: var(--neutral-0);
+    color: var(--neutral-900);
+    border: 1px solid var(--neutral-300);
+    transition: color 500ms ease-in;
+}
+
+body.light__mode .btn__tag:hover{
+    color: var(--neutral-300);
+}
+
+body.light__mode .btn__actual{
+    background-color: var(--red-700);
+    color: var(--neutral-100);
+    transition: background-color 500ms ease;
+}
+
+body.light__mode .btn__actual:hover{
+    background-color: var(--red-400);
+    color: var(--neutral-0);
+}
+
+body.light__mode .extension{
+    background-color: var(--neutral-0);
+}
+
+body.light__mode .title__extensions{
+    color: var(--neutral-800);
+}
+
+body.light__mode .text__extension p{
+    color: var(--neutral-700);
+}
+
+body.light__mode .btn__remove{
+    background-color: var(--neutral-0);
+    color: var(--neutral-900);
+    border: 1px solid var(--neutral-600);
+}
+
+body.light__mode .btn__remove:hover{
+    background-color: var(--red-700);
+    color: var(--neutral-0);
+    border: 1px solid var(--neutral-300);
+}
+
+body.light__mode .toggle-switch input:checked + .slider {
+  background-color: var(--red-700); /* On state color */
+}
+
+/* END LIGHT MODE*/
+
+@media (max-width: 829px) {
+    .extensions header{
+        flex-direction: column;
+        gap: 1em;
+        align-items: center;
+    }
+}
